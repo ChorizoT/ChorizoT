@@ -2,8 +2,6 @@
 
 I’m using **Kotlin** for Android and Native Application, and **Javascript** with NodeJS for the most of my other projects.
 
-I’m currently learning Python and Rust
-
 ### I'm currently working in [@BirdyWood](https://github.com/BirdyWood)'s organization on [Beact](https://github.com/BirdyWood/Beact.kt)
 
 
