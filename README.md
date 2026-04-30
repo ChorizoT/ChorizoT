@@ -47,7 +47,7 @@ Currently working on **[Beact](https://github.com/BirdyWood/Beact.kt)** inside t
 
 ---
 
-## `> git log --oneline`
+## `> git log`
 
 | Status | Project | |
 |--------|---------|---|
