@@ -52,3 +52,4 @@ Currently working on **[Lapeka](https://github.com/ChorizoT/Lapeka)**.
 | Status | Project | |
 |--------|---------|---|
 | 🔥 Active | **[Beact](https://github.com/BirdyWood/Beact.kt)** — Kotlin Native project @ BirdyWood | [@BirdyWood](https://github.com/BirdyWood) |
+| 🔥 Active | **[Lapeka](https://github.com/ChorizoT/Lapeka)** — Native Android App ||
