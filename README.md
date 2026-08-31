@@ -19,7 +19,7 @@
 ## `> whoami`
 
 I'm **Tom** — building native Android apps with Kotlin and backends with Node.js.  
-Currently working on **[Beact](https://github.com/BirdyWood/Beact.kt)** inside the **[@BirdyWood](https://github.com/BirdyWood)** organization.
+Currently working on **[Lapeka](https://github.com/ChorizoT/Lapeka)**.
 
 ---
 
