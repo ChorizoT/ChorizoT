@@ -18,7 +18,7 @@
 
 ## `> whoami`
 
-I'm **Tom** — building native Android apps with Kotlin and backends with Node.js.  
+I build native Android apps with Kotlin and backends with Node.js.  
 Currently working on **[Lapeka](https://github.com/ChorizoT/Lapeka)**.
 
 ---
